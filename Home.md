@@ -1,8 +1,8 @@
 Welcome to the movtinder wiki!
 
-Install 
+## Install 
 
 
-Issues:
+## Issues:
 * If "npm run lint" doesn't work, try to uninstall eslint and jscs globally.
 
