@@ -1,4 +1,4 @@
-
+[General guide for React Starter Kit](https://github.com/kriasoft/react-starter-kit/blob/master/docs/getting-started.md)
 ### Install  
 * If "npm run lint" doesn't work, try to uninstall eslint and jscs globally.
 
