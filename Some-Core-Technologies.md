@@ -9,3 +9,6 @@ Syntactically Awesome Style Sheets. It's an extension of CSS that adds power and
 
 ### [EventEmitter3](https://github.com/primus/eventemitter3)
 EventEmitter3 is a high performance EventEmitter. It has been micro-optimized for various of code paths making this, one of, if not the fastest EventEmitter available for Node.js and browsers. The module is API compatible with the EventEmitter that ships by default with Node.js but there are some slight differences.
+
+###[fbjs](https://github.com/facebook/fbjs)
+The official introduction (don't quite understand yet. If you have more example, please add here): To make it easier for Facebook to share and consume our own JavaScript. Primarily this will allow us to ship code without worrying too much about where it lives, keeping with the spirit of @providesModule but working in the broader JavaScript ecosystem.
