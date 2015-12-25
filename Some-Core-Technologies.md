@@ -13,7 +13,8 @@ EventEmitter3 is a high performance EventEmitter. It has been micro-optimized fo
 ### [fbjs](https://github.com/facebook/fbjs)
 The official introduction (don't quite understand yet. If you have more example, please add here): To make it easier for Facebook to share and consume our own JavaScript. Primarily this will allow us to ship code without worrying too much about where it lives, keeping with the spirit of @providesModule but working in the broader JavaScript ecosystem.
 
-
+### [Babel-core Polyfill](https://babeljs.io/docs/usage/polyfill/)
+This will emulate a full ES6 environment. This polyfill is automatically loaded when using babel-node.
 
 ### More Refs:
 * [In React, how do I detect if my component is rendering from the client or the server?](http://stackoverflow.com/questions/32216383/in-react-how-do-i-detect-if-my-component-is-rendering-from-the-client-or-the-se)
