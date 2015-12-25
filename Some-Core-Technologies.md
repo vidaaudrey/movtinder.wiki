@@ -1,0 +1,11 @@
+### [Front Matter](https://www.npmjs.com/package/front-matter)
+Extract YAML front matter from strings.
+
+### [Jade](http://jade-lang.com/)
+A template language for HTML
+
+### [SASS / SCSS](http://sass-lang.com/)
+Syntactically Awesome Style Sheets. It's an extension of CSS that adds power and elegance to the basic language. It allows to use variables, nested rules, mixins, inline imports, and more. It helps keep .
+
+### [EventEmitter3](https://github.com/primus/eventemitter3)
+EventEmitter3 is a high performance EventEmitter. It has been micro-optimized for various of code paths making this, one of, if not the fastest EventEmitter available for Node.js and browsers. The module is API compatible with the EventEmitter that ships by default with Node.js but there are some slight differences.
