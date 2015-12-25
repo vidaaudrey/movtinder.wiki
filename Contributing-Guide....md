@@ -1,4 +1,3 @@
-# [Contributing to Node.js](https://github.com/nodejs/node/blob/master/CONTRIBUTING.md)
 
 ## Code of Conduct
 
