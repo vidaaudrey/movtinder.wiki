@@ -2,7 +2,7 @@ Welcome to the movtinder wiki!
 
 This project is built upon [React Starter Kit](https://github.com/kriasoft/react-starter-kit)
 
-Visit [the demo site at Heroku](https://movtinder.herokuapp.com/)
+Visit [the deployed website at Heroku](https://movtinder.herokuapp.com/)
 
 ### Development 
 * It's very important to follow the [react-style-guide](https://github.com/vidaaudrey/movtinder/blob/master/docs/react-style-guide.md) 
