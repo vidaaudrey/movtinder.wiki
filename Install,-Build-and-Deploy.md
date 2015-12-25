@@ -1,9 +1,8 @@
 
-## Install 
+### Install  
 * If "npm run lint" doesn't work, try to uninstall eslint and jscs globally.
 
-## Deploy 
+### Deploy 
 * As Heroku doesn't support Babel so well, we have to find another solution to deploy the server: 
     1. Push the 'build' folder to github 'gh-pages' branch use gulp-gh-pages package. Ref: gulpfile.js
     2. Setup heroku to automatically deploy from 'gh-pages' branch  
-
