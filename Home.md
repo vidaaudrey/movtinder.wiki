@@ -4,6 +4,9 @@ This project is built upon [React Starter Kit](https://github.com/kriasoft/react
 
 Visit [the demo site at Heroku](https://movtinder.herokuapp.com/)
 
+### Development 
+* It's very important to follow the [react-style-guide](https://github.com/vidaaudrey/movtinder/blob/master/docs/react-style-guide.md) 
+
 ###API
 [TMDB](http://docs.themoviedb.apiary.io/#)
 
