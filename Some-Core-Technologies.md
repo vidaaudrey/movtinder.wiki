@@ -14,4 +14,5 @@ EventEmitter3 is a high performance EventEmitter. It has been micro-optimized fo
 The official introduction (don't quite understand yet. If you have more example, please add here): To make it easier for Facebook to share and consume our own JavaScript. Primarily this will allow us to ship code without worrying too much about where it lives, keeping with the spirit of @providesModule but working in the broader JavaScript ecosystem.
 
 
-[In React, how do I detect if my component is rendering from the client or the server?](http://stackoverflow.com/questions/32216383/in-react-how-do-i-detect-if-my-component-is-rendering-from-the-client-or-the-se)
+
+* [In React, how do I detect if my component is rendering from the client or the server?](http://stackoverflow.com/questions/32216383/in-react-how-do-i-detect-if-my-component-is-rendering-from-the-client-or-the-se)
